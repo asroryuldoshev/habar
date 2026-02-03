@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Premium Contact Form</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="particles-js"></div>
+<div class="circle"></div>
+<div class="circle"></div>
+<div class="circle"></div>
+
+<form id="contactForm">
+  <!-- Step 1 -->
+  <div class="form-step form-step-active">
+    <input type="text" id="name" placeholder="Ismingiz" required>
+    <input type="text" id="surname" placeholder="Familiyangiz" required>
+    <button type="button" class="next-btn">Next →</button>
+  </div>
+  <!-- Step 2 -->
+  <div class="form-step">
+    <input type="email" id="email" placeholder="Email" required>
+    <input type="text" id="number" placeholder="Telefon raqam" required>
+    <button type="button" class="prev-btn">← Back</button>
+    <button type="button" class="next-btn">Next →</button>
+  </div>
+  <!-- Step 3 -->
+  <div class="form-step">
+    <textarea id="message" placeholder="Xabaringiz" required></textarea>
+
+    <!-- File upload -->
+    <div class="file-upload-wrapper">
+      <input type="file" id="fileUpload" accept="image/*">
+      <div class="file-drop-area">
+        <span class="file-msg">📁 Rasm tanlang yoki shu yerga tashlang</span>
+        <img id="filePreview" src="" alt="" style="display:none;">
+      </div>
+    </div>
+
+    <button type="button" class="prev-btn">← Back</button>
+    <button type="submit">Send Message 🚀</button>
+  </div>
+
+  <!-- Honeypot -->
+  <input type="text" name="hiddenField" style="display:none">
+</form>
+
+<div class="overlay" id="overlay">
+  <div class="loader"></div>
+  <div class="success" id="success">
+    <div class="checkmark">✓</div>
+    <p>Xabaringiz yuborildi!</p>
+  </div>
+</div>
+
+<audio id="clickSound" src="assets/click.mp3"></audio>
+<audio id="successSound" src="assets/success.mp3"></audio>
+
+<script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
